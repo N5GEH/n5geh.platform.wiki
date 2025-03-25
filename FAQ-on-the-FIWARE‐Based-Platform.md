@@ -5,7 +5,7 @@ The content mainly reflects the authors' experience and may not be accurate or c
 ## Table of Questions
 - [What is the purpose of FIWARE?](#what-is-the-purpose-of-fiware)
 - [Which entity types should be defined for an entity?](#which-entity-types-should-be-defined-for-an-entity)
-- [When should Service-Path be used?](#when-should-service-path-be-used)
+- [What is Fiware-ServicePath and when should it be used?](#what-is-fiware-servicepath-and-when-should-it-be-used)
 - [When can Autoprovisioning be used effectively?](#when-can-autoprovisioning-be-used-effectively)
 - [How are Service Group (Config Group) and Device/Entity mapped?](#how-are-service-group-config-group-and-deviceentity-mapped)
 - [Which parameters of Service Group have what meanings and effects? Is there a list of necessary parameters?](#which-parameters-of-service-group-have-what-meanings-and-effects-is-there-a-list-of-necessary-parameters)
@@ -13,8 +13,8 @@ The content mainly reflects the authors' experience and may not be accurate or c
 - [Can Commands have metadata? If so, how can they be used effectively?](#can-commands-have-metadata-if-so-how-can-they-be-used-effectively)
 - [Can Entity Name be equated with Device ID and Attribute Name with Object ID?](#can-entity-name-be-equated-with-device-id-and-attribute-name-with-object-id)
 - [How can temporary entities or temporary attributes be used for analysis?](#how-can-temporary-entities-or-temporary-attributes-be-used-for-analysis)
-- [Which version should be used for individual GEs (Generic Enablers)?](#which-version-should-be-used-for-individual-ges-generic-enablers)
-- [Should one create multiple individual subscriptions or a broad subscription? What is the difference between these approaches?](#should-one-create-multiple-individual-subscriptions-or-a-broad-subscription-what-is-the-difference-between-these-approaches)
+- [Which version should be used for individual Generic Enablers (GEs)?](#which-version-should-be-used-for-individual-generic-enablers-ges)
+- [Should I create multiple individual subscriptions or one generic subscription?](#should-i-create-multiple-individual-subscriptions-or-one-generic-subscription)
 
 
 ### What is the purpose of FIWARE?
@@ -40,7 +40,7 @@ Generally, there are two approaches to defining your entity types:
   - **Advantage:** Uniform data schema for different objects.
   - **Disadvantage:** Initially not intuitive; adjustments are often required afterward.
 
-### What is Fiware-ServicePath  and when should it be used?
+### What is Fiware-ServicePath and when should it be used?
 
 `Fiware-ServicePath` create extra segments inside a tenant, i.e., `Fiware-Service`.
 Currently, we do not use `Service-Path`, because it introduces additional complexity to data queries.
